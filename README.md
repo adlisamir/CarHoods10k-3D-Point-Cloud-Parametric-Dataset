@@ -13,7 +13,7 @@
 To solve this, I have **extracted, cleaned, and condensed the entire 400GB+ dataset into a single, high-speed `.h5` (HDF5) file.**  
 * 3D geometries were uniformly downsampled to 8,192 points using Area-Based and Farthest Point Sampling (FPS).
 * 54 topological CAD parameters were aligned with their respective meshes.
-* The result is a highly efficient, plug-and-play dataset ready for immediate PyTorch/TensorFlow ingestion.
+* The result is a highly efficient, plug-and-play dataset ready for immediate PyTorch/TensorFlow workflow.
 
 ## 📊 Dataset Contents
 
